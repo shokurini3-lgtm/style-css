@@ -1,0 +1,49 @@
+body{ 
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    color: aqua;
+}
+
+h1{
+    color: blueviolet;
+}
+a{
+    color: lightskyblue;
+}
+a:hover {
+color: orange;
+}
+ul > li{
+    font-weight: bold;
+}
+/* sibling selecor */
+h1 + p {
+    background-color: red;
+    padding: 30px;
+    border-radius: 50px;
+    font-size: 30px;
+}
+/* :hover pseudo-class */
+ul li:hover {
+    color: lime;
+}
+
+/*nth-child(n) pseudo-class */
+ul li:nth-child(2) {
+    background-color: rgb(25, 0, 255);
+}
+/* before pseudo-element */
+ul li::before {
+    content: "🚀 ";
+}
+
+/* ::before pseudo-element */
+a::after {
+    content: "🌌"
+}
+
+/* ::first-letter pseudo-element */
+p::first-letter{
+    font-size: 200%;
+    color: green;
+}
